@@ -1,0 +1,53 @@
+{
+  "name": "korean-web-reader",
+  "version": "1.0.0",
+  "description": "한국어 사이트(EUC-KR·CP949)와 자바스크립트 페이지를 Markdown·텍스트·링크·메타·PDF 글로 바꾸는 Node.js 라이브러리 | Read Korean web pages (EUC-KR/CP949 and JavaScript-rendered) as Markdown, text, links, metadata or PDF text.",
+  "keywords": [
+    "korean",
+    "korea",
+    "web-reader",
+    "markdown",
+    "jina-reader",
+    "scraping",
+    "euc-kr",
+    "cp949",
+    "pdf-text",
+    "웹읽기",
+    "본문추출",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/web_reader?utm_source=npm&utm_medium=lib&utm_campaign=korean-web-reader",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-web-reader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-web-reader/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
