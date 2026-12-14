@@ -33,14 +33,20 @@ export interface ReadPageInput {
 export function readPage(input: ReadPageInput, options?: ApickOptions): Promise<ApickResponse>;
 
 export interface ScrapePageInput {
-	/** 가져올 페이지 주소(http/https). */
-	url: string;
+	/** 가져올 페이지 주소(http/https). html 을 보내면 생략할 수 있습니다. */
+	url?: string;
 	/** markdown·text·html·links·metadata·json_ld·tables 중 선택(기본 markdown). */
 	formats?: unknown;
 	/** true 면 브라우저로 렌더링합니다. */
 	javascript?: boolean;
 	/** 캐시 허용 시간(ms). 0 이면 항상 새로 가져옵니다. */
 	max_age_ms?: number;
+	/** 주소 대신 변환할 HTML 원문(5MB 이하). 수집 없이 Markdown 으로 바꿉니다. */
+	html?: string;
+	/** 뺄 CSS 선택자(쉼표로 여러 개). */
+	remove_selector?: string;
+	/** false 면 광고 자리 제거를 끕니다(기본 true). */
+	block_ads?: boolean;
 }
 /** 본문·링크·메타 한 번에 */
 export function scrapePage(input: ScrapePageInput, options?: ApickOptions): Promise<ApickResponse>;

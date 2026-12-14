@@ -33,12 +33,12 @@ test("readPage 은(는) 인증 헤더와 경로로 호출한다", async function
 test("scrapePage 은(는) 인증 헤더와 경로로 호출한다", async function () {
 	const s = await serve(function (req, res) { ok(res); });
 	try {
-		const result = await lib.scrapePage({"url":"sample-url"}, { apiKey: "KEY", baseUrl: s.base });
+		const result = await lib.scrapePage({}, { apiKey: "KEY", baseUrl: s.base });
 		assert.strictEqual(result.api.success, true);
 		assert.strictEqual(s.seen[0].method, "POST");
 		assert.strictEqual(s.seen[0].url, "/rest/web_scrape");
 		assert.strictEqual(s.seen[0].auth, "Bearer KEY");
-		assert.deepStrictEqual(s.seen[0].body, {"url":"sample-url"});
+		assert.deepStrictEqual(s.seen[0].body, {});
 	} finally { s.server.close(); }
 });
 
