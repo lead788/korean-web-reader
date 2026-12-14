@@ -1,6 +1,6 @@
 {
   "name": "korean-web-reader",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "한국어 사이트(EUC-KR·CP949)와 자바스크립트 페이지를 Markdown·텍스트·링크·메타·PDF 글로 바꾸는 Node.js 라이브러리 | Read Korean web pages (EUC-KR/CP949 and JavaScript-rendered) as Markdown, text, links, metadata or PDF text. | readPage(), scrapePage(), pageMetadata(), pageLinks() +1 | APICK REST API client",
   "keywords": [
     "korean",
